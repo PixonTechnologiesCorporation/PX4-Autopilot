@@ -18,7 +18,7 @@ BSD-3-Clause, Copyright (c) 2026 Pixon Technologies Corporation, unless noted.
 | `boards/pixon/v1/nuttx-config/scripts/script.ld` | Linker script | Copyright (C) 2011 Gregory Nutt, BSD-3-Clause |
 | `src/drivers/imu/st/lsm303agr_accel/` | LSM303AGR accelerometer driver | New |
 | `src/drivers/lights/rgbled_is31fl3193/` | IS31FL3193 LED driver | New, structured like PX4 `rgbled_is31fl3195` |
-| `docs/en/flight_controller/pixon_v1.md`, `docs/assets/flight_controller/pixon_v1/` | Documentation page and pictures | New |
+| `docs/en/flight_controller/pixon_v1.md`, `docs/assets/flight_controller/pixon_v1/` | Documentation page and pictures | New. CC BY 4.0 like the rest of the PX4 documentation, see `docs/LICENSE` |
 
 Files without a header in `boards/pixon/v1/` (build configuration and startup
 scripts) are under the same BSD-3-Clause terms, see `LICENSE`.
